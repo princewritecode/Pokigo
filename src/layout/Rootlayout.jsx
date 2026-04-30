@@ -1,5 +1,6 @@
 import { Outlet } from 'react-router';
 import Navbar from '../components/Navbar';
+import Footer from '../components/Footer';
 
 export default function RootLayout()
 {
@@ -9,7 +10,7 @@ export default function RootLayout()
             <main>
                 <Outlet /> {/* This is where Home or Dashboard will appear */}
             </main>
-            <footer>© 2026 My App</footer>
+            <Footer></Footer>
         </div>
     );
 }

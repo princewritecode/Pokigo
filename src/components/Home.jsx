@@ -5,7 +5,6 @@ const Home = () =>
 {
 
     const [pokeData, setPokeData] = useState([]);
-
     const fetchData = async () =>
     {
         const data = await fetch('https://pokeapi.co/api/v2/pokemon');

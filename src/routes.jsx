@@ -6,6 +6,7 @@ import Home from "./components/Home";
 import About from "./components/About";
 import Notfound from "./components/Notfound";
 import Pokinfo from './components/Pokinfo';
+import Pokcart from "./components/Pokcart";
 
 export const router = createBrowserRouter([{
     path: '/',
@@ -21,6 +22,7 @@ export const router = createBrowserRouter([{
             element: <About></About>
         },
         { path: '/contact', element: <Contact></Contact> },
-        { path: 'pokinfo/:id', element: <Pokinfo></Pokinfo> }
+        { path: 'pokinfo/:id', element: <Pokinfo></Pokinfo> },
+        { path: '/cart', element: <Pokcart></Pokcart> }
     ]
 }]);
